@@ -1,0 +1,52 @@
+{
+    "students": [
+        {"fullname": "Aliyor Karimov", "year": 2003},
+        {"fullname": "Madina Rahimova", "year": 2004},
+        {"fullname": "Jasur Jo‘rayev", "year": 2005},
+        {"fullname": "Gulnora Xolmatova", "year": 2006},
+        {"fullname": "Bekzod To‘xtayev", "year": 2007},
+        {"fullname": "Aziza Mamadaliyeva", "year": 2003},
+        {"fullname": "Otabek Xasanov", "year": 2004},
+        {"fullname": "Shahnoza Qodirova", "year": 2005},
+        {"fullname": "Mirjalol Yusupov", "year": 2006},
+        {"fullname": "Ziyoda Ergasheva", "year": 2007},
+        
+        {"fullname": "Dilshod Raxmonov", "year": 2003, "course_id": 3},
+        {"fullname": "Durdona Abdukarimova", "year": 2004, "course_id": 2},
+        {"fullname": "Sherzod Mamatqulov", "year": 2005, "course_id": 5},
+        {"fullname": "Mohira Olimova", "year": 2006, "course_id": 4},
+        {"fullname": "Sarvar Murodov", "year": 2007, "course_id": 1}
+    ],
+    "courses": [
+        {"name": "Python"},
+        {"name": "Math"},
+        {"name": "English"},
+        {"name": "Kickboxing"},
+        {"name": "Football"}
+    ],
+    "companies": [
+        {"company": "O‘zTech Solutions", "year": 1990},
+        {"company": "Samarkand Soft", "year": 1991},
+        {"company": "Global Trade Asia", "year": 1992},
+        {"company": "Orient Logistics", "year": 1993},
+        {"company": "Tashkent Electronics", "year": 1994}
+    ],
+    "employees": [
+        {"fullname": "Sardor Qodirov", "year": 1990},
+        {"fullname": "Malika Sayfullayeva", "year": 1991},
+        {"fullname": "Javlon Ergashev", "year": 1992},
+        {"fullname": "Sevinch To‘laganova", "year": 1993},
+        {"fullname": "Shuhrat Jo‘rayev", "year": 1994},
+        {"fullname": "Nigora Karimova", "year": 1995},
+        {"fullname": "Abbos Xolmatov", "year": 1996},
+        {"fullname": "Lobar Xasanova", "year": 1997},
+        {"fullname": "Rustam Mamatqulov", "year": 1998},
+        {"fullname": "Kamola Yusupova", "year": 1999},
+
+        {"fullname": "Sherzod Olimjonov", "year": 2000, "company_id": 2},
+        {"fullname": "Madina Tursunova", "year": 1992, "company_id": 5},
+        {"fullname": "Farrux Raxmonov", "year": 1994, "company_id": 4},
+        {"fullname": "Mohira Abduqodirova", "year": 1996, "company_id": 3},
+        {"fullname": "Olimjon Sattorov", "year": 1998, "company_id": 1}
+    ]
+}
